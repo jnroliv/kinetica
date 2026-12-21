@@ -68,6 +68,7 @@ android {
         signingConfigs {
             release {
                 storeFile rootProject.file(keystoreProps['storeFile'])
+                storeType 'JKS'
                 storePassword keystoreProps['storePassword']
                 keyAlias keystoreProps['keyAlias']
                 keyPassword keystoreProps['keyPassword']
