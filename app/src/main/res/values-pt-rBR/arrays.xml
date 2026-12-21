@@ -5,138 +5,12 @@
     <!-- Step tables for SteppedSliderPreference, in ms. Dense where a few milliseconds
          are felt, sparse where they are not; each holds its setting's default exactly and
          ends where the old linear slider ended. TimingStepsTest reads them. -->
-    <string-array name="timing_steps_autospace" translatable="false">
-        <item>10</item>
-        <item>15</item>
-        <item>20</item>
-        <item>25</item>
-        <item>30</item>
-        <item>35</item>
-        <item>40</item>
-        <item>45</item>
-        <item>50</item>
-        <item>60</item>
-        <item>70</item>
-        <item>80</item>
-        <item>90</item>
-        <item>100</item>
-        <item>110</item>
-        <item>120</item>
-        <item>130</item>
-        <item>140</item>
-        <item>150</item>
-        <item>175</item>
-        <item>200</item>
-        <item>225</item>
-        <item>250</item>
-        <item>275</item>
-        <item>300</item>
-        <item>350</item>
-        <item>400</item>
-        <item>450</item>
-        <item>500</item>
-        <item>550</item>
-        <item>600</item>
-        <item>650</item>
-        <item>700</item>
-        <item>750</item>
-        <item>800</item>
-    </string-array>
-    <string-array name="timing_steps_retract" translatable="false">
-        <item>10</item>
-        <item>15</item>
-        <item>20</item>
-        <item>25</item>
-        <item>30</item>
-        <item>35</item>
-        <item>40</item>
-        <item>45</item>
-        <item>50</item>
-        <item>60</item>
-        <item>70</item>
-        <item>80</item>
-        <item>90</item>
-        <item>100</item>
-        <item>110</item>
-        <item>120</item>
-        <item>130</item>
-        <item>140</item>
-        <item>150</item>
-        <item>175</item>
-        <item>200</item>
-        <item>225</item>
-        <item>250</item>
-        <item>275</item>
-        <item>300</item>
-        <item>350</item>
-        <item>400</item>
-        <item>450</item>
-        <item>500</item>
-        <item>550</item>
-        <item>600</item>
-        <item>650</item>
-        <item>700</item>
-        <item>750</item>
-        <item>800</item>
-        <item>900</item>
-        <item>1000</item>
-        <item>1100</item>
-        <item>1200</item>
-        <item>1300</item>
-        <item>1400</item>
-        <item>1500</item>
-        <item>1600</item>
-        <item>1700</item>
-        <item>1800</item>
-        <item>1900</item>
-        <item>2000</item>
-    </string-array>
-    <string-array name="timing_steps_long_press" translatable="false">
-        <item>25</item>
-        <item>30</item>
-        <item>35</item>
-        <item>40</item>
-        <item>45</item>
-        <item>50</item>
-        <item>60</item>
-        <item>70</item>
-        <item>80</item>
-        <item>90</item>
-        <item>100</item>
-        <item>110</item>
-        <item>120</item>
-        <item>130</item>
-        <item>140</item>
-        <item>150</item>
-        <item>175</item>
-        <item>200</item>
-        <item>225</item>
-        <item>250</item>
-        <item>275</item>
-        <item>300</item>
-        <item>325</item>
-        <item>350</item>
-        <item>375</item>
-        <item>400</item>
-        <item>450</item>
-        <item>500</item>
-        <item>550</item>
-        <item>600</item>
-        <item>650</item>
-        <item>700</item>
-    </string-array>
 
     <string-array name="popup_shape_entries">
         <item>Linha única</item>
         <item>3 x 3</item>
         <item>4 x 3</item>
         <item>5 x 3</item>
-    </string-array>
-    <string-array name="popup_shape_values" translatable="false">
-        <item>row</item>
-        <item>3</item>
-        <item>4</item>
-        <item>5</item>
     </string-array>
 
     <string-array name="emoji_tone_entries">
@@ -153,30 +27,12 @@
         <item>Painel próprio</item>
     </string-array>
     <!-- Order and names as ExtraCatalog.MODES. -->
-    <string-array name="kaomoji_values" translatable="false">
-        <item>off</item>
-        <item>tabs</item>
-        <item>pane</item>
-    </string-array>
-    <!-- Order and names as EmojiTone.NAMES. -->
-    <string-array name="emoji_tone_values" translatable="false">
-        <item>none</item>
-        <item>light</item>
-        <item>medium_light</item>
-        <item>medium</item>
-        <item>medium_dark</item>
-        <item>dark</item>
-    </string-array>
+        <!-- Order and names as EmojiTone.NAMES. -->
 
     <string-array name="landscape_arrangement_entries">
         <item>Dividido até as bordas</item>
         <item>Centralizado</item>
         <item>Largura total</item>
-    </string-array>
-    <string-array name="landscape_arrangement_values" translatable="false">
-        <item>split</item>
-        <item>centered</item>
-        <item>stretch</item>
     </string-array>
 
     <string-array name="layout_mode_entries">
@@ -187,38 +43,19 @@
         <item>Modo de uma mão (direita)</item>
         <item>Modo de uma mão (esquerda)</item>
     </string-array>
-    <string-array name="layout_mode_values" translatable="false">
-        <item>full</item>
-        <item>right</item>
-        <item>left</item>
-        <item>split</item>
-        <item>one_handed</item>
-        <item>one_handed_left</item>
-    </string-array>
 
     <string-array name="swipe_look_entries">
         <item>Rastro</item>
         <item>Teclas iluminadas</item>
         <item>Ambos</item>
     </string-array>
-    <string-array name="swipe_look_values" translatable="false">
-        <item>trail</item>
-        <item>keys</item>
-        <item>both</item>
-    </string-array>
-    <string-array name="trail_gradient_entries">
+        <string-array name="trail_gradient_entries">
         <item>Desativado</item>
         <item>Ao longo do rastro</item>
         <item>De acordo com a velocidade</item>
         <item>Uma cor por dedo</item>
     </string-array>
-    <string-array name="trail_gradient_values" translatable="false">
-        <item>off</item>
-        <item>length</item>
-        <item>speed</item>
-        <item>thumbs</item>
-    </string-array>
-    <!-- In FeelPreset's order (FeelPresetTest). -->
+        <!-- In FeelPreset's order (FeelPresetTest). -->
     <string-array name="feel_entries">
         <item>Padrão</item>
         <item>Suave</item>
@@ -236,12 +73,7 @@
         <item>Feixe fosforescente</item>
         <item>Forma de onda</item>
     </string-array>
-    <string-array name="trail_style_values" translatable="false">
-        <item>classic</item>
-        <item>phosphor</item>
-        <item>wave</item>
-    </string-array>
-    <string-array name="trail_color_entries">
+        <string-array name="trail_color_entries">
         <item>Arco-íris</item>
         <item>Arco-íris compartilhado</item>
         <item>Vermelho</item>
@@ -252,27 +84,11 @@
         <item>Cor personalizada</item>
         <item>Cor do tema</item>
     </string-array>
-    <string-array name="trail_color_values" translatable="false">
-        <item>rainbow</item>
-        <item>shared</item>
-        <item>red</item>
-        <item>orange</item>
-        <item>green</item>
-        <item>cyan</item>
-        <item>violet</item>
-        <item>custom</item>
-        <item>theme</item>
-    </string-array>
 
     <string-array name="theme_mode_entries">
         <item>Tema escuro do Kinetica (padrão)</item>
         <item>Material You (Android 12 ou superior)</item>
         <item>Cor personalizada</item>
-    </string-array>
-    <string-array name="theme_mode_values" translatable="false">
-        <item>default</item>
-        <item>dynamic</item>
-        <item>custom</item>
     </string-array>
 
     <string-array name="theme_color_entries">
@@ -289,21 +105,6 @@
         <item>Âmbar</item>
         <item>Laranja</item>
         <item>Marrom</item>
-    </string-array>
-    <string-array name="theme_color_values" translatable="false">
-        <item>#5468FF</item>
-        <item>#F44336</item>
-        <item>#E91E63</item>
-        <item>#9C27B0</item>
-        <item>#673AB7</item>
-        <item>#3F51B5</item>
-        <item>#2196F3</item>
-        <item>#00BCD4</item>
-        <item>#009688</item>
-        <item>#4CAF50</item>
-        <item>#FFC107</item>
-        <item>#FF9800</item>
-        <item>#795548</item>
     </string-array>
 
     <!-- The learned-words list's orders, as PersonalWordRows.Order lists them. -->
@@ -327,16 +128,6 @@
         <item>Duas palavras</item>
         <item>Três palavras</item>
     </string-array>
-    <string-array name="beside_count_values" translatable="false">
-        <item>1</item>
-        <item>2</item>
-        <item>3</item>
-    </string-array>
-    <string-array name="reinforce_values" translatable="false">
-        <item>small</item>
-        <item>medium</item>
-        <item>large</item>
-    </string-array>
 
     <string-array name="comma_mode_entries">
         <item>Vírgula (padrão)</item>
@@ -353,12 +144,7 @@
         <item>Ignorar maiúsculas e minúsculas: Andor também é acionado por andor</item>
         <item>Preservar maiúsculas e minúsculas: Andor gera And/or</item>
     </string-array>
-    <string-array name="trigger_case_values" translatable="false">
-        <item>exact</item>
-        <item>ignore</item>
-        <item>carry</item>
-    </string-array>
-    <string-array name="period_mode_entries">
+        <string-array name="period_mode_entries">
         <item>Ponto (padrão)</item>
         <item>Remover (a barra de espaço fica mais larga)</item>
         <item>Caractere personalizado</item>
@@ -368,26 +154,11 @@
         <item>Seletor de emojis</item>
         <item>Kaomojis e símbolos</item>
     </string-array>
-    <string-array name="comma_mode_values" translatable="false">
-        <item>keep</item>
-        <item>remove</item>
-        <item>char</item>
-        <item>text</item>
-        <item>paste</item>
-        <item>select_all</item>
-        <item>emoji</item>
-        <item>kaomoji</item>
-    </string-array>
 
     <string-array name="autocorrect_entries">
         <item>Desativada</item>
         <item>Normal</item>
         <item>Agressiva</item>
-    </string-array>
-    <string-array name="autocorrect_values" translatable="false">
-        <item>off</item>
-        <item>normal</item>
-        <item>aggressive</item>
     </string-array>
 
     <string-array name="enter_corrects_entries">
@@ -424,61 +195,17 @@
         <item>Personalizado</item>
     </string-array>
     <!-- NowPreset.Kind.DATE, in its order. -->
-    <string-array name="date_style_values" translatable="false">
-        <item>system</item>
-        <item>iso</item>
-        <item>spaced</item>
-        <item>dotted</item>
-        <item>compact</item>
-        <item>custom</item>
-    </string-array>
-    <string-array name="time_style_entries">
+        <string-array name="time_style_entries">
         <item>Conforme o formato do celular</item>
         <item>23:59</item>
         <item>23:59:30</item>
         <item>235930</item>
         <item>Personalizado</item>
     </string-array>
-    <string-array name="time_style_values" translatable="false">
-        <item>system</item>
-        <item>hm</item>
-        <item>hms</item>
-        <item>hms_compact</item>
-        <item>custom</item>
-    </string-array>
-    <string-array name="stamp_style_entries" tools:ignore="TypographyDashes">
+        <string-array name="stamp_style_entries" tools:ignore="TypographyDashes">
         <item>2025-12-31 23:59:30</item>
         <item>20251231-235930</item>
         <item>Personalizado</item>
-    </string-array>
-    <string-array name="stamp_style_values" translatable="false">
-        <item>iso</item>
-        <item>compact</item>
-        <item>custom</item>
-    </string-array>
-    <string-array name="enter_corrects_values" translatable="false">
-        <item>always</item>
-        <item>newline</item>
-        <item>never</item>
-    </string-array>
-    <string-array name="motion_rings_at_values" translatable="false">
-        <item>touch</item>
-        <item>key</item>
-    </string-array>
-    <string-array name="shift_slide_values" translatable="false">
-        <item>off</item>
-        <item>step</item>
-        <item>select</item>
-    </string-array>
-    <string-array name="word_slide_stops_values" translatable="false">
-        <item>words</item>
-        <item>pieces</item>
-        <item>marks</item>
-    </string-array>
-    <string-array name="language_mode_values" translatable="false">
-        <item>one</item>
-        <item>mix</item>
-        <item>follow</item>
     </string-array>
 
     <string-array name="language_entries">
@@ -499,50 +226,13 @@
         <item>עברית (em fase experimental)</item>
         <item>العربية (em fase experimental)</item>
     </string-array>
-    <string-array name="language_values" translatable="false">
-        <item>en</item>
-        <item>it</item>
-        <item>es</item>
-        <item>pl</item>
-        <item>cs</item>
-        <item>nl</item>
-        <item>de</item>
-        <item>fr</item>
-        <item>no</item>
-        <item>ro</item>
-        <item>pt</item>
-        <item>pt_pt</item>
-        <item>ru</item>
-        <item>uk</item>
-        <item>he</item>
-        <item>ar</item>
-    </string-array>
-    <!-- The enabled set's default: every language but the experimental ones (Prefs). -->
-    <string-array name="language_default_values" translatable="false">
-        <item>en</item>
-        <item>it</item>
-        <item>es</item>
-        <item>pl</item>
-        <item>cs</item>
-        <item>nl</item>
-        <item>de</item>
-        <item>fr</item>
-        <item>no</item>
-        <item>ro</item>
-        <item>pt</item>
-        <item>pt_pt</item>
-    </string-array>
+        <!-- The enabled set's default: every language but the experimental ones (Prefs). -->
 
 
     <string-array name="theme_brightness_entries">
         <item>Escuro</item>
         <item>Claro</item>
         <item>Seguir o sistema</item>
-    </string-array>
-    <string-array name="theme_brightness_values" translatable="false">
-        <item>dark</item>
-        <item>light</item>
-        <item>system</item>
     </string-array>
 
     <string-array name="key_arrangement_entries">
@@ -551,10 +241,4 @@
         <item>QZERTY (Z e W invertidos)</item>
         <item>AZERTY (layout francês)</item>
     </string-array>
-    <string-array name="key_arrangement_values" translatable="false">
-        <item>qwerty</item>
-        <item>qwertz</item>
-        <item>qzerty</item>
-        <item>azerty</item>
-    </string-array>
-</resources>
+    </resources>
